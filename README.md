@@ -12,7 +12,7 @@ ________________________________________________________________________________
 
 # Dr. Deepanshu 
 
-**Postdoctoral Researcher, [The University of Alabama, USA](https://ua.edu/){:target="_blank"} [Aug 2025-Jul 2026]**
+**Postdoctoral Researcher, [The University of Alabama, USA](https://ua.edu/){:target="_blank"} [Aug 2026-Present]**
 
 **Postdoctoral Researcher, [Michigan State University, USA](https://msu.edu/){:target="_blank"} [Aug 2025-Jul 2026]**
 
