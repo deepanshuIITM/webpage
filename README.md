@@ -12,7 +12,12 @@ ________________________________________________________________________________
 
 # Dr. Deepanshu 
 
-**Postdoctoral Researcher, [The University of Alabama, USA](https://ua.edu/){:target="_blank"}** [Aug 2026-Present]
+**Assistant Professor, [Indian Institute of Technology (BHU), Varanasi, India](https://iitbhu.ac.in/){:target="_blank"}** [Dec 2026-Present]
+__________________________________________________________________________________________________________
+
+## Post-Ph.D. Experience 
+
+**Postdoctoral Researcher, [The University of Alabama, USA](https://ua.edu/){:target="_blank"}** [Aug 2026-Dec 2026]
 
 **Postdoctoral Researcher, [Michigan State University, USA](https://msu.edu/){:target="_blank"}** [Aug 2025-Jul 2026]
 
